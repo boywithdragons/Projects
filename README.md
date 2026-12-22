@@ -1,4 +1,4 @@
-﻿# PROJECT
+# PROJECT
 
 A static portfolio showcase for [boywithdragons](https://github.com/boywithdragons), designed for GitHub Pages at `/Projects/`.
 
@@ -20,7 +20,7 @@ Edit `data/projects.json` to update featured editorial content. The first three 
 
 ## Deploy
 
-Create a public GitHub repository named `Projects`, push this directory to `main`, then select **GitHub Actions** as the Pages source under Settings â†’ Pages. The included workflow builds and deploys the `dist` folder. The intended URL is `https://boywithdragons.github.io/Projects/`; it is not live until deployment succeeds.
+Create a public GitHub repository named `Projects`, push this directory to `main`, then select **GitHub Actions** as the Pages source under Settings → Pages. The included workflow builds and deploys the `dist` folder. The intended URL is `https://boywithdragons.github.io/Projects/`; it is not live until deployment succeeds.
 
 ## Known limitations
 
