@@ -1,0 +1,8 @@
+﻿node_modules/
+dist/
+.env*
+preview.err
+preview.html
+preview.log
+preview.mjs
+preview.py

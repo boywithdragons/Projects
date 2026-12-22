@@ -1,0 +1,2 @@
+import test from 'node:test';import assert from 'node:assert/strict';import {readFile} from 'node:fs/promises';
+const p=JSON.parse(await readFile('data/projects.json','utf8'));test('exactly nine featured projects',()=>assert.equal(p.length,9));test('mandatory first three',()=>assert.deepEqual(p.slice(0,3).map(x=>x.repo),['UC-NL-AI-Product-case-study','Hyper-Note','Direction']));test('unique repositories',()=>assert.equal(new Set(p.map(x=>x.repo)).size,p.length));test('source mapping',()=>p.forEach(x=>assert.ok(x.id&&x.title&&x.repo&&x.summary)));
